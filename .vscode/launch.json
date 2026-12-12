@@ -1,0 +1,60 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "0. Run everything (all steps in order)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all.py",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "1. Family relations (from filenames)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/family_relations.py",
+      "args": [
+        "${env:HOME}/Downloads/Brick Store Museum__Experiential Project Fall _26"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2a. Face matching - ArcFace (best)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/face_match.py",
+      "args": [
+        "${env:HOME}/Downloads/Brick Store Museum__Experiential Project Fall _26",
+        "--model",
+        "arcface"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2b. Face matching - SFace (baseline)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/face_match.py",
+      "args": [
+        "${env:HOME}/Downloads/Brick Store Museum__Experiential Project Fall _26",
+        "--model",
+        "sface"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3. Paper figures + model comparison",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/make_figures.py",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

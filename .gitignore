@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Museum photos stay with the museum
+Brick Store Museum__Experiential Project Fall _26/
